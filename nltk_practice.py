@@ -62,9 +62,10 @@ def exercises():
     # problem 4
     print(len(set(text2)))
 
-    # problem 7
-
-if __name__ == '__main__':
+    # problem 22
     words = [w for w in text5 if len(w) == 4]
     fdist = FreqDist(words)
     print([w[0] for w in fdist.most_common(len(words))])
+
+if __name__ == '__main__':
+    exercises()
