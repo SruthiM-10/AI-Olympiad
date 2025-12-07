@@ -2,6 +2,7 @@
 NLP Exercises from Coding Interview Companion for AI and Deep Learning on Udemy
 """
 
+# NLP Vectorization : Math - Question Drive
 def vectorization():
     from sklearn.feature_extraction.text import CountVectorizer
     corpus = [
